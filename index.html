@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="auther" content="Amir Shahin" />
+    <title>Game Discovery Platform</title>
+    <link rel="icon" href="./favicon_io/android-chrome-512x512.png" />
+    <!--& Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Comfortaa:wght@300..700&display=swap"
+      rel="stylesheet"
+    />
+    <!--^ ===== Bootstrap ===== -->
+    <link rel="stylesheet" href="./css/bootstrap.min.css" />
+    <!-- ===== Main Style sheet ===== -->
+    <link rel="stylesheet" href="./css/main.css" />
+  </head>
+  <body>
+    <header class="hero-img"></header>
+    <main>
+      <section class="container">
+        <nav
+          class="mynav navbar navbar-expand-lg nav-bg position-sticky mx-auto top-0 z-3 col-md-10 col-lg-12 overflow-hidden px-4"
+        >
+          <h5
+            class="navbar-brand mb-0 text-uppercase d-flex flex-wrap align-items-center gap-2"
+          >
+            <img
+              src="./images/logo-sm.png"
+              alt="logo image"
+              style="max-width: 40px"
+            />
+            <span>Game Reviews</span>
+          </h5>
+          <button
+            class="navbar-toggler"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#navbarSupportedContent"
+            aria-controls="navbarSupportedContent"
+            aria-expanded="false"
+            aria-label="Toggle navigation"
+          >
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div
+            class="collapse small navbar-collapse"
+            id="navbarSupportedContent"
+          >
+            <ul class="navbar-nav ms-auto mb-2 mb-lg-0 menu small text-white">
+              <li class="nav-item">
+                <button
+                  class="nav-link active text-uppercase"
+                  aria-current="page"
+                  data-category="mmorpg"
+                >
+                  mmorpg
+                </button>
+              </li>
+              <li class="nav-item">
+                <button class="nav-link text-uppercase" data-category="shooter">
+                  shooter
+                </button>
+              </li>
+              <li class="nav-item">
+                <button class="nav-link text-uppercase" data-category="sailing">
+                  sailing
+                </button>
+              </li>
+              <li class="nav-item">
+                <button
+                  class="nav-link text-uppercase"
+                  data-category="permadeath"
+                >
+                  permadeath
+                </button>
+              </li>
+              <li class="nav-item">
+                <button
+                  class="nav-link text-uppercase"
+                  data-category="superhero"
+                >
+                  superhero
+                </button>
+              </li>
+              <li class="nav-item">
+                <button class="nav-link text-uppercase" data-category="pixel">
+                  pixel
+                </button>
+              </li>
+            </ul>
+          </div>
+        </nav>
+
+        <section class="games-section my-5 position-relative">
+          <div class="row g-4" id="gameData"></div>
+        </section>
+      </section>
+      <section id="gameDetails" class="details-section d-none"></section>
+      <section class="loader-section">
+        <div
+          class="loading position-fixed d-none z-3 justify-content-center align-items-center"
+        >
+          <span class="loader"></span>
+        </div>
+      </section>
+    </main>
+
+    <!--! ============ BootStrap JS File ============ -->
+    <script src="./js/bootstrap.bundle.min.js"></script>
+    <!--! ============ Main Js File ============ -->
+    <script src="js/main.js" type="module"></script>
+  </body>
+</html>
